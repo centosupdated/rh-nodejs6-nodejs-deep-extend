@@ -7,7 +7,7 @@
 
 Name:           %{?scl_prefix}nodejs-%{module_name}
 Version:        0.4.1
-Release:        2%{?dist}
+Release:        3%{?dist}
 Summary:        Recursive object extending
 License:        MIT
 URL:            https://github.com/unclechu/node-deep-extend
@@ -50,6 +50,9 @@ mocha
 %{nodejs_sitelib}/%{module_name}
 
 %changelog
+* Mon May 28 2018 Zuzana Svetlikova <zsvetlik@redhat.com> - 0.4.1-3
+- Resolves: RHBZ#1543198, rebuild for multiarch
+
 * Mon Nov 07 2016 Zuzana Svetlikova <zsvetlik@redhat.com> - 0.4.1-2
 - Copy lib dir in %%install
 
